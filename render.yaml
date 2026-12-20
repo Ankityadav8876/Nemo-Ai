@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: nemo-money
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev && npm run build
+    startCommand: node server/index.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22.15.0"
+      - key: HOST
+        value: "0.0.0.0"
+      - key: MONGODB_URI
+        sync: false
+      - key: TRUST_RENDER_PROXY
+        value: "1"

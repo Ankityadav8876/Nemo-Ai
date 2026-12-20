@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Nemo: Debug API on port 4100",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/index.js",
+      "runtimeArgs": ["--env-file-if-exists=.env"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PORT": "4100",
+        "HOST": "127.0.0.1"
+      },
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**", "${workspaceFolder}/node_modules/**"]
+    }
+  ]
+}

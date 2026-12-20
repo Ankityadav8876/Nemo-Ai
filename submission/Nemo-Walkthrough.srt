@@ -1,0 +1,131 @@
+1
+00:00:00,300 --> 00:00:04,700
+Can I spend two thousand rupees today? Let's see how
+
+2
+00:00:04,700 --> 00:00:09,100
+Nemo answers that question, using one month of sample transactions.
+
+3
+00:00:09,900 --> 00:00:13,950
+I'll create a new account for Ankit. This gives him
+
+4
+00:00:13,950 --> 00:00:18,000
+a separate workspace, with his own budget and transaction history.
+
+5
+00:00:18,800 --> 00:00:22,033
+Ankit earns sixty five thousand rupees a month.
+
+6
+00:00:22,033 --> 00:00:25,267
+His answers are estimates, so they won't be
+
+7
+00:00:25,267 --> 00:00:28,500
+counted twice when he imports his bank statement.
+
+8
+00:00:29,300 --> 00:00:33,300
+Here's a fictional bank statement. Nemo finds nine
+
+9
+00:00:33,300 --> 00:00:37,300
+transactions, including a freelance deposit. Ankit can review
+
+10
+00:00:37,300 --> 00:00:41,300
+each one and correct the category before saving.
+
+11
+00:00:42,100 --> 00:00:46,600
+Next, Ankit enters his regular expenses and savings. He wants
+
+12
+00:00:46,600 --> 00:00:51,100
+to build a reserve, and his main challenge is overspending.
+
+13
+00:00:51,900 --> 00:00:55,933
+The dashboard shows seventy three thousand rupees in recorded
+
+14
+00:00:55,933 --> 00:00:59,967
+income. Housing is the biggest expense. The balance is
+
+15
+00:00:59,967 --> 00:01:04,000
+this month's cash flow, independent of his bank balance.
+
+16
+00:01:04,800 --> 00:01:07,861
+Now let's add a small expense. A hundred
+
+17
+00:01:07,861 --> 00:01:10,922
+and thirty one rupees for lunch brings the
+
+18
+00:01:10,922 --> 00:01:13,600
+month's spending to exactly twenty three thousand.
+
+19
+00:01:14,400 --> 00:01:17,567
+Ankit sets a monthly limit of thirty thousand
+
+20
+00:01:17,567 --> 00:01:20,733
+rupees. He has fifty thousand left from income,
+
+21
+00:01:20,733 --> 00:01:23,900
+but only seven thousand left in the budget.
+
+22
+00:01:24,700 --> 00:01:28,900
+Twenty thousand rupees of existing savings go towards an emergency
+
+23
+00:01:28,900 --> 00:01:33,100
+fund. Ankit is already forty percent of the way there.
+
+24
+00:01:33,900 --> 00:01:37,500
+Now we can answer the original question. A two
+
+25
+00:01:37,500 --> 00:01:41,100
+thousand rupee purchase would leave forty eight thousand from
+
+26
+00:01:41,100 --> 00:01:44,300
+income, and five thousand inside the spending limit.
+
+27
+00:01:45,100 --> 00:01:49,521
+Nemo can check the spending breakdown, too. The conversation is
+
+28
+00:01:49,521 --> 00:01:53,500
+saved, so Ankit can come back to it later.
+
+29
+00:01:54,300 --> 00:01:57,361
+Ankit turns on the reminders he wants. This
+
+30
+00:01:57,361 --> 00:02:00,422
+web preview shows updates inside the app. Device
+
+31
+00:02:00,422 --> 00:02:03,100
+reminders are part of the native build.
+
+32
+00:02:03,900 --> 00:02:08,400
+After a refresh, his records are still here. That's
+
+33
+00:02:08,400 --> 00:02:12,400
+Nemo, a personal finance companion for everyday decisions.

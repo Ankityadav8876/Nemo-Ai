@@ -1,0 +1,37 @@
+export const blue = "#3065ed",
+  ink = "#101e3b",
+  muted = "#6b7892",
+  line = "#e6ebf4",
+  bg = "#f5f8fd",
+  green = "#099475",
+  red = "#d54359",
+  white = "#fff",
+  light = "#ecf2ff";
+export const row = { flexDirection: "row", alignItems: "center", gap: 10 },
+  between = { ...row, justifyContent: "space-between" },
+  fill = { flex: 1 },
+  center = { alignItems: "center", justifyContent: "center" },
+  stack = { gap: 16 };
+export const panel = {
+  backgroundColor: white,
+  borderRadius: 23,
+  padding: 22,
+  borderWidth: 1,
+  borderColor: line,
+  gap: 18,
+  boxShadow: "0 4px 14px #1a396006",
+};
+export const colors = [
+  blue,
+  "#ff984e",
+  "#9a70ef",
+  "#1dbba7",
+  "#f25b89",
+  "#4eb853",
+  "#eb9f2f",
+  "#e25565",
+  "#239ace",
+  "#b48557",
+  "#91a3bc",
+  green,
+];

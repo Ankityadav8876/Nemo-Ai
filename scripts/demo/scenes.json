@@ -1,0 +1,80 @@
+[
+  [
+    "Nemo",
+    "Can I spend|₹2,000 today?",
+    "One purchase. Two checks. Do I have the money, and will I stay within my budget?",
+    "Can I spend two thousand rupees today? Let's see how Nemo answers that question, using one month of sample transactions."
+  ],
+  [
+    "Account",
+    "A workspace|of your own",
+    "Account records and chat history are saved in MongoDB.",
+    "I'll create a new account for Ankit. This gives him a separate workspace, with his own budget and transaction history."
+  ],
+  [
+    "Onboarding",
+    "Start with|a paycheck",
+    "Enter income and pay frequency by hand or use voice input on a supported device.",
+    "Ankit earns sixty five thousand rupees a month. His answers are estimates, so they won't be counted twice when he imports his bank statement."
+  ],
+  [
+    "Statement",
+    "Review before|importing",
+    "The Node.js server extracts dates, amounts and categories from a text-based PDF.",
+    "Here's a fictional bank statement. Nemo finds nine transactions, including a freelance deposit. Ankit can review each one and correct the category before saving."
+  ],
+  [
+    "Planning",
+    "Give savings|a purpose",
+    "Profile estimates describe the plan. Recorded payments tell us what happened.",
+    "Next, Ankit enters his regular expenses and savings. He wants to build a reserve, and his main challenge is overspending."
+  ],
+  [
+    "Dashboard",
+    "Where did the|money go?",
+    "₹73,000 in  ·  ₹22,869 out|Housing is the largest expense.",
+    "The dashboard shows seventy three thousand rupees in recorded income. Housing is the biggest expense. The balance is this month's cash flow, independent of his bank balance."
+  ],
+  [
+    "Transactions",
+    "A lunch|for ₹131",
+    "Food and dining goes up. The new balance is ₹50,000.",
+    "Now let's add a small expense. A hundred and thirty one rupees for lunch brings the month's spending to exactly twenty three thousand."
+  ],
+  [
+    "Budget",
+    "₹7,000 left|to spend",
+    "A ₹30,000 limit leaves less room than the cash flow figure suggests.",
+    "Ankit sets a monthly limit of thirty thousand rupees. He has fifty thousand left from income, but only seven thousand left in the budget."
+  ],
+  [
+    "Savings",
+    "A fund for|emergencies",
+    "₹20,000 saved toward a ₹50,000 target puts Ankit at 40%.",
+    "Twenty thousand rupees of existing savings go towards an emergency fund. Ankit is already forty percent of the way there."
+  ],
+  [
+    "Ask Nemo",
+    "What about|that ₹2,000?",
+    "After the purchase, ₹48,000 remains from income and ₹5,000 remains in the budget.",
+    "Now we can answer the original question. A two thousand rupee purchase would leave forty eight thousand from income, and five thousand inside the spending limit."
+  ],
+  [
+    "Conversation",
+    "Keep the|context",
+    "Ask a follow-up and reopen the saved conversation from History.",
+    "Nemo can check the spending breakdown, too. The conversation is saved, so Ankit can come back to it later."
+  ],
+  [
+    "Reminders",
+    "Choose what|to watch",
+    "Budget, savings and monthly updates are controlled separately.",
+    "Ankit turns on the reminders he wants. This web preview shows updates inside the app. Device reminders are part of the native build."
+  ],
+  [
+    "Nemo",
+    "One month,|one decision",
+    "React Native + Expo   /   Node.js + MongoDB",
+    "After a refresh, his records are still here. That's Nemo, a personal finance companion for everyday decisions."
+  ]
+]

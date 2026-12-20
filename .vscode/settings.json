@@ -1,0 +1,25 @@
+{
+  "files.exclude": {
+    "node_modules": true,
+    "dist": true,
+    "web-preview": true,
+    "exports": true,
+    "frames": true,
+    "logs": true,
+    ".expo": true,
+    ".local": true,
+    "*.log": true,
+    "Nemo-demo.mp4": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/web-preview": true,
+    "**/exports": true,
+    "**/frames": true,
+    "**/.local": true,
+    "**/.env": true
+  },
+  "explorer.compactFolders": false,
+  "files.insertFinalNewline": true
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Nemo",
+  "slug": "nemo-money",
+  "version": "1.0.0",
+  "orientation": "portrait",
+  "android": { "package": "com.nemoai.moneycompanion" },
+  "ios": { "bundleIdentifier": "com.nemoai.moneycompanion" },
+  "plugins": [
+    "expo-speech-recognition",
+    "expo-notifications",
+    "expo-secure-store",
+    "expo-font"
+  ]
+}
