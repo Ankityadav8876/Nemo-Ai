@@ -3,12 +3,29 @@
   "slug": "nemo-money",
   "version": "1.0.0",
   "orientation": "portrait",
-  "android": { "package": "com.nemoai.moneycompanion" },
-  "ios": { "bundleIdentifier": "com.nemoai.moneycompanion" },
+  "android": {
+    "package": "com.nemoai.moneycompanion",
+    "permissions": [
+      "android.permission.RECORD_AUDIO"
+    ]
+  },
+  "ios": {
+    "bundleIdentifier": "com.nemoai.moneycompanion",
+    "infoPlist": {
+      "NSSpeechRecognitionUsageDescription": "Allow $(PRODUCT_NAME) to use speech recognition.",
+      "NSMicrophoneUsageDescription": "Allow $(PRODUCT_NAME) to use the microphone."
+    }
+  },
   "plugins": [
     "expo-speech-recognition",
     "expo-notifications",
     "expo-secure-store",
     "expo-font"
-  ]
+  ],
+  "extra": {
+    "eas": {
+      "projectId": "634d3b4d-504b-40e2-b3ea-ab4ba5825cdf"
+    }
+  },
+  "owner": "ankitydv8876"
 }
